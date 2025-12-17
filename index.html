@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 26</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 26: Qual è la Migliore Città? 🇮🇹<br>(Qual è la Città Migliore?)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 26. Os italianos adoram debater e comparar tudo: comida, times de futebol e, especialmente, cidades. Na aula de hoje, vamos aprender as ferramentas gramaticais para fazer o mesmo. O tema são as <strong>comparações</strong>. Vamos dominar os <strong>Comparativos</strong>, para dizer que algo é "mais que", "menos que" ou "tão... quanto", e os <strong>Superlativos</strong>, para dizer que algo é "o mais" ou "muitíssimo". Esta é uma habilidade de comunicação fundamental no nível B1, que permite expressar preferências e opiniões de forma clara e precisa. Ao final da aula, você poderá participar de qualquer debate sobre qual é a melhor cidade da Itália! <em>Cominciamo il confronto!</em> (Vamos começar a comparação!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Cidades e Comparações</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>La città</strong> <button class="audio-button" onclick="playAudio('La città')">🔊</button></td>
+    <td>A cidade<br><span class="ipa">/la tʃitˈta/</span><br><span class="pronuncia-guia">(La tchi-TÁ)</span></td>
+    <td><strong>Moderno/a</strong> <button class="audio-button" onclick="playAudio('Moderno')">🔊</button></td>
+    <td>Moderno/a<br><span class="ipa">/moˈdɛr.no/</span><br><span class="pronuncia-guia">(Mo-DÉR-no)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il paese</strong> <button class="audio-button" onclick="playAudio('Il paese')">🔊</button></td>
+    <td>A cidade pequena, o vilarejo<br><span class="ipa">/il paˈe.ze/</span><br><span class="pronuncia-guia">(Il pa-Ê-ze)</span></td>
+    <td><strong>Antico/a</strong> <button class="audio-button" onclick="playAudio('Antico')">🔊</button></td>
+    <td>Antigo/a<br><span class="ipa">/anˈti.ko/</span><br><span class="pronuncia-guia">(An-TÍ-co)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il centro</strong> <button class="audio-button" onclick="playAudio('Il centro')">🔊</button></td>
+    <td>O centro<br><span class="ipa">/il ˈtʃɛn.tro/</span><br><span class="pronuncia-guia">(Il TCHÊN-tro)</span></td>
+    <td><strong>Rumoroso/a</strong> <button class="audio-button" onclick="playAudio('Rumoroso')">🔊</button></td>
+    <td>Barulhento/a<br><span class="ipa">/ru.moˈro.zo/</span><br><span class="pronuncia-guia">(Ru-mo-RÔ-zo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La periferia</strong> <button class="audio-button" onclick="playAudio('La periferia')">🔊</button></td>
+    <td>A periferia<br><span class="ipa">/la pe.ri.feˈri.a/</span><br><span class="pronuncia-guia">(La pe-ri-fe-RÍ-a)</span></td>
+    <td><strong>Tranquillo/a</strong> <button class="audio-button" onclick="playAudio('Tranquillo')">🔊</button></td>
+    <td>Tranquilo/a<br><span class="ipa">/tranˈkwil.lo/</span><br><span class="pronuncia-guia">(Tran-QUÍL-lo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Grande</strong> <button class="audio-button" onclick="playAudio('Grande')">🔊</button></td>
+    <td>Grande<br><span class="ipa">/ˈɡran.de/</span><br><span class="pronuncia-guia">(GRÁN-de)</span></td>
+    <td><strong>Caro/a</strong> <button class="audio-button" onclick="playAudio('Caro')">🔊</button></td>
+    <td>Caro/a<br><span class="ipa">/ˈka.ro/</span><br><span class="pronuncia-guia">(CÁ-ro)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Piccolo/a</strong> <button class="audio-button" onclick="playAudio('Piccolo')">🔊</button></td>
+    <td>Pequeno/a<br><span class="ipa">/ˈpik.ko.lo/</span><br><span class="pronuncia-guia">(PÍC-co-lo)</span></td>
+    <td><strong>Economico/a</strong> <button class="audio-button" onclick="playAudio('Economico')">🔊</button></td>
+    <td>Barato/a<br><span class="ipa">/e.koˈnɔ.mi.ko/</span><br><span class="pronuncia-guia">(E-co-NÓ-mi-co)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Bello/a</strong> <button class="audio-button" onclick="playAudio('Bello')">🔊</button></td>
+    <td>Bonito/a<br><span class="ipa">/ˈbɛl.lo/</span><br><span class="pronuncia-guia">(BÉL-lo)</span></td>
+    <td><strong>Il vantaggio</strong> <button class="audio-button" onclick="playAudio('Il vantaggio')">🔊</button></td>
+    <td>A vantagem<br><span class="ipa">/il vanˈtad.dʒo/</span><br><span class="pronuncia-guia">(Il van-TÁ-djo)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Brutto/a</strong> <button class="audio-button" onclick="playAudio('Brutto')">🔊</button></td>
+    <td>Feio/a<br><span class="ipa">/ˈbrut.to/</span><br><span class="pronuncia-guia">(BRÚT-to)</span></td>
+    <td><strong>Lo svantaggio</strong> <button class="audio-button" onclick="playAudio('Lo svantaggio')">🔊</button></td>
+    <td>A desvantagem<br><span class="ipa">/lo zvanˈtad.dʒo/</span><br><span class="pronuncia-guia">(Lo zvan-TÁ-djo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Interessante</strong> <button class="audio-button" onclick="playAudio('Interessante')">🔊</button></td>
+    <td>Interessante<br><span class="ipa">/in.te.resˈsan.te/</span><br><span class="pronuncia-guia">(In-te-res-SÁN-te)</span></td>
+    <td><strong>La qualità della vita</strong> <button class="audio-button" onclick="playAudio('La qualità della vita')">🔊</button></td>
+    <td>A qualidade de vida<br><span class="ipa">/la kwa.liˈta ˈdel.la ˈvi.ta/</span><br><span class="pronuncia-guia">(La qua-li-TÁ DÉL-la VÍ-ta)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Noioso/a</strong> <button class="audio-button" onclick="playAudio('Noioso')">🔊</button></td>
+    <td>Entediante<br><span class="ipa">/noˈjo.zo/</span><br><span class="pronuncia-guia">(Noi-Ô-zo)</span></td>
+    <td><strong>La differenza</strong> <button class="audio-button" onclick="playAudio('La differenza')">🔊</button></td>
+    <td>A diferença<br><span class="ipa">/la dif.feˈrɛn.tsa/</span><br><span class="pronuncia-guia">(La dif-fe-RÊN-tsa)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 I Comparativi (Os Comparativos)</h4>
+  <p>Usamos os comparativos para comparar duas coisas, pessoas ou situações. Existem três tipos:</p>
+  
+  <p><strong>1. Comparativo di Maggioranza (Superioridade):</strong> <code>più + [adjetivo] + di / che</code> (mais ... que)</p>
+  <p><strong>2. Comparativo di Minoranza (Inferioridade):</strong> <code>meno + [adjetivo] + di / che</code> (menos ... que)</p>
+  <p><strong>3. Comparativo di Uguaglianza (Igualdade):</strong> <code>(così) ... come</code> ou <code>(tanto) ... quanto</code> (tão ... como/quanto)</p>
+
+  <h4>A Dúvida Crucial: `DI` ou `CHE`?</h4>
+  <p>Esta é a regra mais importante dos comparativos de superioridade e inferioridade:</p>
+   <table>
+    <tr><th>Use <strong>DI</strong>...</th><th>Use <strong>CHE</strong>...</th></tr>
+    <tr>
+        <td>...antes de <strong>substantivos</strong>.</td>
+        <td>...antes de <strong>adjetivos</strong>.</td>
+    </tr>
+     <tr>
+        <td>...antes de <strong>pronomes</strong>.</td>
+        <td>...antes de <strong>advérbios</strong>.</td>
+    </tr>
+     <tr>
+        <td>...antes de <strong>advérbios de lugar</strong>.</td>
+        <td>...antes de <strong>verbos no infinitivo</strong>.</td>
+    </tr>
+      <tr>
+        <td>...depois de um <strong>superlativo</strong>.</td>
+        <td>...antes de <strong>preposições</strong>.</td>
+    </tr>
+    <tr>
+        <td><strong>Ex:</strong> Roma è più grande <strong>di</strong> Milano.</td>
+        <td><strong>Ex:</strong> Roma è più bella <strong>che</strong> moderna.</td>
+    </tr>
+     <tr>
+        <td><strong>Ex:</strong> Io sono più alto <strong>di</strong> te.</td>
+        <td><strong>Ex:</strong> È più facile parlare <strong>che</strong> fare.</td>
+    </tr>
+  </table>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 I Superlativi (Os Superlativos)</h4>
+    <p>Usamos os superlativos para expressar uma qualidade no seu grau máximo. Existem dois tipos:</p>
+    
+    <h4>1. Superlativo Relativo (O mais / O menos)</h4>
+    <p>Indica o grau máximo ou mínimo de uma qualidade em relação a um grupo.</p>
+    <p><strong>Fórmula:</strong> <code>articolo + più/meno + aggettivo + di/tra</code></p>
+    <ul>
+        <li>Roma è <strong>la città più grande d'Italia</strong>. <button class="audio-button" onclick="playAudio('Roma è la città più grande d\'Italia.')">🔊</button> (Roma é a maior cidade da Itália - do grupo "Itália")</li>
+        <li>Marco è <strong>il ragazzo meno simpatico tra i miei amici</strong>. <button class="audio-button" onclick="playAudio('Marco è il ragazzo meno simpatico tra i miei amici.')">🔊</button> (Marco é o rapaz menos simpático entre meus amigos - do grupo "amigos")</li>
+    </ul>
+
+    <h4>2. Superlativo Assoluto (Muitíssimo, -íssimo)</h4>
+    <p>Indica uma qualidade em seu grau máximo, sem comparação com outros.</p>
+    <p><strong>Formação:</strong> Remova a vogal final do adjetivo e adicione <strong>-issimo/a/i/e</strong>, concordando com o substantivo.</p>
+    <ul>
+        <li>Quel film è <strong>bellissimo</strong>! <button class="audio-button" onclick="playAudio('Quel film è bellissimo!')">🔊</button> (Aquele filme é belíssimo / muito belo!)</li>
+        <li>Le pizze qui sono <strong>buonissime</strong>. <button class="audio-button" onclick="playAudio('Le pizze qui sono buonissime.')">🔊</button> (As pizzas aqui são ótimas / muito boas.)</li>
+    </ul>
+    <p>Também se pode formar com <strong>molto + adjetivo</strong> (ex: <em>molto bello</em>).</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Secondo te, è più bella Roma o Milano? <button class="audio-button" onclick="playAudio('Secondo te, è più bella Roma o Milano?')">🔊</button></td><td><span class="ipa">/seˈkon.do te ɛ ˈpju ˈbɛl.la ˈro.ma o miˈla.no/</span><br><span class="pronuncia-guia">(Se-CÔN-do té, é piú BÉL-la RÔ-ma o mi-LÁ-no?)</span></td><td>Na sua opinião, Roma ou Milão é mais bonita?</td></tr>
+    <tr><td>2. Per me, Roma è più affascinante di Milano. <button class="audio-button" onclick="playAudio('Per me, Roma è più affascinante di Milano.')">🔊</button></td><td><span class="ipa">/per me ˈro.ma ɛ ˈpju af.faʃ.ʃiˈnan.te di miˈla.no/</span><br><span class="pronuncia-guia">(Per mé, RÔ-ma é piú af-fa-shi-NÁN-te di mi-LÁ-no)</span></td><td>Para mim, Roma é mais fascinante que Milão.</td></tr>
+    <tr><td>3. Però Milano è più moderna e organizzata. <button class="audio-button" onclick="playAudio('Però Milano è più moderna e organizzata.')">🔊</button></td><td><span class="ipa">/peˈrɔ miˈla.no ɛ ˈpju moˈdɛr.na e or.ɡa.nidˈdza.ta/</span><br><span class="pronuncia-guia">(Pe-RÓ mi-LÁ-no é piú mo-DÉR-na e or-ga-ni-DZÁ-ta)</span></td><td>Porém Milão é mais moderna e organizada.</td></tr>
+    <tr><td>4. La vita in un piccolo paese è meno stressante che in una grande città. <button class="audio-button" onclick="playAudio('La vita in un piccolo paese è meno stressante che in una grande città.')">🔊</button></td><td><span class="ipa">/la ˈvi.ta in um ˈpik.ko.lo paˈe.ze ɛ ˈme.no stresˈsan.te ke in ˈu.na ˈɡran.de tʃitˈta/</span><br><span class="pronuncia-guia">(La VÍ-ta in um PÍC-co-lo pa-Ê-ze é MÊ-no stres-SÁN-te ke in Ú-na GRÁN-de tchi-TÁ)</span></td><td>A vida em uma cidade pequena é menos estressante que em uma cidade grande.</td></tr>
+    <tr><td>5. Vivere in periferia è tanto tranquillo quanto noioso. <button class="audio-button" onclick="playAudio('Vivere in periferia è tanto tranquillo quanto noioso.')">🔊</button></td><td><span class="ipa">/ˈvi.ve.re in pe.ri.feˈri.a ɛ ˈtan.to tranˈkwil.lo ˈkwan.to noˈjo.zo/</span><br><span class="pronuncia-guia">(VÍ-ve-re in pe-ri-fe-RÍ-a é TÁN-to tran-QUÍL-lo QUÁN-to noi-Ô-zo)</span></td><td>Morar na periferia é tão tranquilo quanto entediante.</td></tr>
+    <tr><td>6. Questa piazza è bella come quella. <button class="audio-button" onclick="playAudio('Questa piazza è bella come quella.')">🔊</button></td><td><span class="ipa">/ˈkwe.sta ˈpjat.tsa ɛ ˈbɛl.la ˈko.me ˈkwel.la/</span><br><span class="pronuncia-guia">(QUÊS-ta PIÁT-tsa é BÉL-la CÔ-me QUÉL-la)</span></td><td>Esta praça é tão bonita como aquela.</td></tr>
+    <tr><td>7. Firenze è una delle città più belle del mondo. <button class="audio-button" onclick="playAudio('Firenze è una delle città più belle del mondo.')">🔊</button></td><td><span class="ipa">/fiˈrɛn.tse ɛ ˈu.na ˈdel.le tʃitˈta ˈpju ˈbɛl.le del ˈmon.do/</span><br><span class="pronuncia-guia">(Fi-RÊN-tse é Ú-na DÉL-le tchi-TÁ piú BÉL-le del MÔN-do)</span></td><td>Florença é uma das cidades mais belas do mundo.</td></tr>
+    <tr><td>8. Questo è il ristorante più caro della città. <button class="audio-button" onclick="playAudio('Questo è il ristorante più caro della città.')">🔊</button></td><td><span class="ipa">/ˈkwe.sto ɛ il ri.stoˈran.te ˈpju ˈka.ro ˈdel.la tʃitˈta/</span><br><span class="pronuncia-guia">(QUÊS-to é il ris-to-RÁN-te piú CÁ-ro DÉL-la tchi-TÁ)</span></td><td>Este é o restaurante mais caro da cidade.</td></tr>
+    <tr><td>9. La pizza napoletana è la migliore di tutte. <button class="audio-button" onclick="playAudio('La pizza napoletana è la migliore di tutte.')">🔊</button></td><td><span class="ipa">/la ˈpit.tsa na.po.leˈta.na ɛ la miʎˈʎo.re di ˈtut.te/</span><br><span class="pronuncia-guia">(La PÍT-tsa na-po-le-TÁ-na é la mi-LHÔ-re di TÚT-te)</span></td><td>A pizza napolitana é a melhor de todas.</td></tr>
+    <tr><td>10. Questo gelato è buonissimo! <button class="audio-button" onclick="playAudio('Questo gelato è buonissimo!')">🔊</button></td><td><span class="ipa">/ˈkwe.sto dʒeˈla.to ɛ bwoˈnis.si.mo/</span><br><span class="pronuncia-guia">(QUÊS-to dje-LÁ-to é buo-NÍS-si-mo!)</span></td><td>Este sorvete é muito bom!</td></tr>
+    <tr><td>11. È un film interessantissimo. <button class="audio-button" onclick="playAudio('È un film interessantissimo.')">🔊</button></td><td><span class="ipa">/ɛ un ˈfilm in.te.res.sanˈtis.si.mo/</span><br><span class="pronuncia-guia">(É um film in-te-res-san-TÍS-si-mo)</span></td><td>É um filme interessantíssimo.</td></tr>
+    <tr><td>12. La qualità della vita al sud è migliore che al nord. <button class="audio-button" onclick="playAudio('La qualità della vita al sud è migliore che al nord.')">🔊</button></td><td><span class="ipa">/la kwa.liˈta ˈdel.la ˈvi.ta al sud ɛ miʎˈʎo.re ke al ˈnɔrd/</span><br><span class="pronuncia-guia">(La qua-li-TÁ DÉL-la VÍ-ta al sud é mi-LHÔ-re ke al nórd)</span></td><td>A qualidade de vida no sul é melhor que no norte.</td></tr>
+    <tr><td>13. Non sono d'accordo, al nord ci sono più opportunità. <button class="audio-button" onclick="playAudio('Non sono d\'accordo, al nord ci sono più opportunità.')">🔊</button></td><td><span class="ipa">/non ˈso.no dakˈkɔr.do al ˈnɔrd tʃi ˈso.no ˈpju op.por.tu.niˈta/</span><br><span class="pronuncia-guia">(Non SÔ-no dak-CÓR-do, al nórd tchi SÔ-no piú op-por-tu-ni-TÁ)</span></td><td>Não concordo, no norte há mais oportunidades.</td></tr>
+    <tr><td>14. Viaggiare in treno è più comodo che in macchina. <button class="audio-button" onclick="playAudio('Viaggiare in treno è più comodo che in macchina.')">🔊</button></td><td><span class="ipa">/vjadˈdʒa.re in ˈtrɛ.no ɛ ˈpju ˈkɔ.mo.do ke in ˈmak.ki.na/</span><br><span class="pronuncia-guia">(Via-DJÁ-re in TRÉ-no é piú CÔ-mo-do ke in MÁK-ki-na)</span></td><td>Viajar de trem é mais confortável que de carro.</td></tr>
+    <tr><td>15. Ma in macchina sei più libero. <button class="audio-button" onclick="playAudio('Ma in macchina sei più libero.')">🔊</button></td><td><span class="ipa">/ma in ˈmak.ki.na ˈsɛi ˈpju ˈli.be.ro/</span><br><span class="pronuncia-guia">(Ma in MÁK-ki-na séi piú LÍ-be-ro)</span></td><td>Mas de carro você é mais livre.</td></tr>
+    <tr><td>16. Questa strada è meno trafficata dell'altra. <button class="audio-button" onclick="playAudio('Questa strada è meno trafficata dell\'altra.')">🔊</button></td><td><span class="ipa">/ˈkwe.sta ˈstra.da ɛ ˈme.no traf.fiˈka.ta delˈlal.tra/</span><br><span class="pronuncia-guia">(QUÊS-ta STRÁ-da é MÊ-no traf-fi-CÁ-ta del-LÁL-tra)</span></td><td>Esta rua é menos movimentada que a outra.</td></tr>
+    <tr><td>17. Mio fratello è più piccolo di me. <button class="audio-button" onclick="playAudio('Mio fratello è più piccolo di me.')">🔊</button></td><td><span class="ipa">/ˈmi.o fraˈtɛl.lo ɛ ˈpju ˈpik.ko.lo di me/</span><br><span class="pronuncia-guia">(MÍ-o fra-TÉL-lo é piú PÍC-co-lo di mé)</span></td><td>Meu irmão é mais novo (menor) que eu.</td></tr>
+    <tr><td>18. È il più giovane della famiglia. <button class="audio-button" onclick="playAudio('È il più giovane della famiglia.')">🔊</button></td><td><span class="ipa">/ɛ il ˈpju ˈdʒo.va.ne ˈdel.la faˈmiʎ.ʎa/</span><br><span class="pronuncia-guia">(É il piú DJÔ-va-ne DÉL-la fa-MÍ-lha)</span></td><td>Ele é o mais jovem da família.</td></tr>
+    <tr><td>19. La mia auto è meno veloce della tua. <button class="audio-button" onclick="playAudio('La mia auto è meno veloce della tua.')">🔊</button></td><td><span class="ipa">/la ˈmi.a ˈau.to ɛ ˈme.no veˈlo.tʃe ˈdel.la ˈtu.a/</span><br><span class="pronuncia-guia">(La MÍ-a ÁU-to é MÊ-no ve-LÔ-tche DÉL-la TÚ-a)</span></td><td>Meu carro é menos rápido que o seu.</td></tr>
+    <tr><td>20. Questo libro è più noioso che lungo. <button class="audio-button" onclick="playAudio('Questo libro è più noioso che lungo.')">🔊</button></td><td><span class="ipa">/ˈkwe.sto ˈli.bro ɛ ˈpju noˈjo.zo ke ˈluŋ.ɡo/</span><br><span class="pronuncia-guia">(QUÊS-to LÍ-bro é piú noi-Ô-zo ke LÚN-go)</span></td><td>Este livro é mais entediante que longo.</td></tr>
+    <tr><td>21. Qual è lo svantaggio più grande di vivere qui? <button class="audio-button" onclick="playAudio('Qual è lo svantaggio più grande di vivere qui?')">🔊</button></td><td><span class="ipa">/ˈkwal ɛ lo zvanˈtad.dʒo ˈpju ˈɡran.de di ˈvi.ve.re kwi/</span><br><span class="pronuncia-guia">(Quál é lo zvan-TÁ-djo piú GRÁN-de di VÍ-ve-re cuí?)</span></td><td>Qual é a maior desvantagem de morar aqui?</td></tr>
+    <tr><td>22. Il traffico è terribile, è la cosa peggiore. <button class="audio-button" onclick="playAudio('Il traffico è terribile, è la cosa peggiore.')">🔊</button></td><td><span class="ipa">/il ˈtraf.fi.ko ɛ terˈri.bi.le ɛ la ˈkɔ.za pedˈdʒo.re/</span><br><span class="pronuncia-guia">(Il TRÁF-fi-co é ter-RÍ-bi-le, é la CÓ-za pe-DJÔ-re)</span></td><td>O trânsito é terrível, é a pior coisa.</td></tr>
+    <tr><td>23. Vivere in centro è più divertente che vivere in periferia. <button class="audio-button" onclick="playAudio('Vivere in centro è più divertente che vivere in periferia.')">🔊</button></td><td><span class="ipa">/ˈvi.ve.re in ˈtʃɛn.tro ɛ ˈpju di.verˈtɛn.te ke ˈvi.ve.re in pe.ri.feˈri.a/</span><br><span class="pronuncia-guia">(VÍ-ve-re in TCHÊN-tro é piú di-ver-TÊN-te ke VÍ-ve-re in pe-ri-fe-RÍ-a)</span></td><td>Morar no centro é mais divertido que morar na periferia.</td></tr>
+    <tr><td>24. Sono altissimo, sono il più alto della squadra. <button class="audio-button" onclick="playAudio('Sono altissimo, sono il più alto della squadra.')">🔊</button></td><td><span class="ipa">/ˈso.no alˈtis.si.mo ˈso.no il ˈpju ˈal.to ˈdel.la ˈskwa.dra/</span><br><span class="pronuncia-guia">(SÔ-no al-TÍS-si-mo, SÔ-no il piú ÁL-to DÉL-la SKUÁ-dra)</span></td><td>Sou altíssimo, sou o mais alto do time.</td></tr>
+    <tr><td>25. La cucina italiana è più buona di quella francese. <button class="audio-button" onclick="playAudio('La cucina italiana è più buona di quella francese.')">🔊</button></td><td><span class="ipa">/la kuˈtʃi.na i.taˈlja.na ɛ ˈpju ˈbwɔ.na di ˈkwel.la franˈtʃe.ze/</span><br><span class="pronuncia-guia">(La cu-TCHÍ-na i-ta-LIÁ-na é piú BUÔ-na di QUÉL-la fran-TCHÊ-ze)</span></td><td>A cozinha italiana é melhor (mais boa) que a francesa.</td></tr>
+    <tr><td>26. Questo appartamento è carissimo. <button class="audio-button" onclick="playAudio('Questo appartamento è carissimo.')">🔊</button></td><td><span class="ipa">/ˈkwe.sto ap.par.taˈmen.to ɛ kaˈris.si.mo/</span><br><span class="pronuncia-guia">(QUÊS-to ap-par-ta-MÊN-to é ca-RÍS-si-mo)</span></td><td>Este apartamento é caríssimo.</td></tr>
+    <tr><td>27. È il più caro che ho visto. <button class="audio-button" onclick="playAudio('È il più caro che ho visto.')">🔊</button></td><td><span class="ipa">/ɛ il ˈpju ˈka.ro ke ɔ ˈvi.sto/</span><br><span class="pronuncia-guia">(É il piú CÁ-ro ke ó VÍS-to)</span></td><td>É o mais caro que eu vi.</td></tr>
+    <tr><td>28. L'inverno qui è meno freddo che nel mio paese. <button class="audio-button" onclick="playAudio('L\'inverno qui è meno freddo che nel mio paese.')">🔊</button></td><td><span class="ipa">/linˈvɛr.no kwi ɛ ˈme.no ˈfred.do ke nel ˈmi.o paˈe.ze/</span><br><span class="pronuncia-guia">(Lin-VÉR-no cuí é MÊ-no FRÉD-do ke nel MÍ-o pa-Ê-ze)</span></td><td>O inverno aqui é menos frio que no meu país.</td></tr>
+    <tr><td>29. Questo è il peggior caffè che abbia mai bevuto. <button class="audio-button" onclick="playAudio('Questo è il peggior caffè che abbia mai bevuto.')">🔊</button></td><td><span class="ipa">/ˈkwe.sto ɛ il pedˈdʒor kafˈfɛ ke ˈab.bja ˈmai beˈvu.to/</span><br><span class="pronuncia-guia">(QUÊS-to é il pe-DJÓR caf-FÉ ke ÁB-bia mái be-VÚ-to)</span></td><td>Este é o pior café que eu já bebi.</td></tr>
+    <tr><td>30. Il mio cane è intelligente come il tuo. <button class="audio-button" onclick="playAudio('Il mio cane è intelligente come il tuo.')">🔊</button></td><td><span class="ipa">/il ˈmi.o ˈka.ne ɛ in.tel.liˈdʒɛn.te ˈko.me il ˈtu.o/</span><br><span class="pronuncia-guia">(Il MÍ-o CÁ-ne é in-tel-li-DJÊN-te CÔ-me il TÚ-o)</span></td><td>Meu cachorro é tão inteligente como o seu.</td></tr>
+    <tr><td>31. È più facile parlare che ascoltare. <button class="audio-button" onclick="playAudio('È più facile parlare che ascoltare.')">🔊</button></td><td><span class="ipa">/ɛ ˈpju ˈfa.tʃi.le parˈla.re ke a.skolˈta.re/</span><br><span class="pronuncia-guia">(É piú FÁ-tchi-le par-LÁ-re ke as-col-TÁ-re)</span></td><td>É mais fácil falar que escutar.</td></tr>
+    <tr><td>32. Questa torta è meno dolce di quella. <button class="audio-button" onclick="playAudio('Questa torta è meno dolce di quella.')">🔊</button></td><td><span class="ipa">/ˈkwe.sta ˈtor.ta ɛ ˈme.no ˈdol.tʃe di ˈkwel.la/</span><br><span class="pronuncia-guia">(QUÊS-ta TÓR-ta é MÊ-no DÓL-tche di QUÉL-la)</span></td><td>Este bolo é menos doce que aquele.</td></tr>
+    <tr><td>33. Sono più stanco oggi che ieri. <button class="audio-button" onclick="playAudio('Sono più stanco oggi che ieri.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈpju ˈstaŋ.ko ˈɔd.dʒi ke ˈjɛ.ri/</span><br><span class="pronuncia-guia">(SÔ-no piú STÁN-co Ó-dji ke IÉ-ri)</span></td><td>Estou mais cansado hoje que ontem.</td></tr>
+    <tr><td>34. Ho meno di venti euro. <button class="audio-button" onclick="playAudio('Ho meno di venti euro.')">🔊</button></td><td><span class="ipa">/ɔ ˈme.no di ˈven.ti ˈɛu.ro/</span><br><span class="pronuncia-guia">(Ó MÊ-no di VÊN-ti ÉU-ro)</span></td><td>Tenho menos de vinte euros.</td></tr>
+    <tr><td>35. La mia camera è la stanza più piccola della casa. <button class="audio-button" onclick="playAudio('La mia camera è la stanza più piccola della casa.')">🔊</button></td><td><span class="ipa">/la ˈmi.a ˈka.me.ra ɛ la ˈstan.tsa ˈpju ˈpik.ko.la ˈdel.la ˈka.za/</span><br><span class="pronuncia-guia">(La MÍ-a CÁ-me-ra é la STÁN-tsa piú PÍC-co-la DÉL-la KÁ-za)</span></td><td>Meu quarto é o menor cômodo da casa.</td></tr>
+    <tr><td>36. Qual è il film più noioso che hai mai visto? <button class="audio-button" onclick="playAudio('Qual è il film più noioso che hai mai visto?')">🔊</button></td><td><span class="ipa">/ˈkwal ɛ il ˈfilm ˈpju noˈjo.zo ke ˈai ˈmai ˈvi.sto/</span><br><span class="pronuncia-guia">(Quál é il film piú noi-Ô-zo ke ái mái VÍS-to?)</span></td><td>Qual é o filme mais entediante que você já viu?</td></tr>
+    <tr><td>37. Questa è un'occasione importantissima per me. <button class="audio-button" onclick="playAudio('Questa è un\'occasione importantissima per me.')">🔊</button></td><td><span class="ipa">/ˈkwe.sta ɛ u.nok.kaˈzjo.ne im.por.tanˈtis.si.ma per me/</span><br><span class="pronuncia-guia">(QUÊS-ta é u-nok-ka-ZIÔ-ne im-por-tan-TÍS-si-ma per mé)</span></td><td>Esta é uma ocasião importantíssima para mim.</td></tr>
+    <tr><td>38. Il Nord Italia è più ricco del Sud. <button class="audio-button" onclick="playAudio('Il Nord Italia è più ricco del Sud.')">🔊</button></td><td><span class="ipa">/il ˈnɔrd iˈta.lja ɛ ˈpju ˈrik.ko del sud/</span><br><span class="pronuncia-guia">(Il Nórd i-TÁ-lia é piú RÍK-ko del sud)</span></td><td>O Norte da Itália é mais rico que o Sul.</td></tr>
+    <tr><td>39. Ma il cibo del Sud è ottimo. <button class="audio-button" onclick="playAudio('Ma il cibo del Sud è ottimo.')">🔊</button></td><td><span class="ipa">/ma il ˈtʃi.bo del sud ɛ ˈɔt.ti.mo/</span><br><span class="pronuncia-guia">(Ma il TCHÍ-bo del sud é ÓT-ti-mo)</span></td><td>Mas a comida do Sul é ótima.</td></tr>
+    <tr><td>40. I vantaggi sono maggiori degli svantaggi. <button class="audio-button" onclick="playAudio('I vantaggi sono maggiori degli svantaggi.')">🔊</button></td><td><span class="ipa">/i vanˈtad.dʒi ˈso.no madˈdʒo.ri deʎ.ʎi zvanˈtad.dʒi/</span><br><span class="pronuncia-guia">(I van-TÁ-dji SÔ-no ma-DJÔ-ri de-lhi zvan-TÁ-dji)</span></td><td>As vantagens são maiores que as desvantagens.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Roma vs. Milano</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Il dibattito su quale sia la città migliore tra Roma e Milano è un classico in Italia. Sono due città diversissime. Roma è la capitale, una città antichissima e piena di storia. È considerata una delle città più belle del mondo, con i suoi monumenti imponenti. La vita a Roma è forse meno frenetica di quella di Milano, e il clima è decisamente migliore, più caldo e soleggiato. Milano, d'altra parte, è la capitale economica e della moda. È una città molto più moderna, più efficiente e più internazionale di Roma. Le opportunità di lavoro sono maggiori e i servizi funzionano meglio. Tuttavia, la vita a Milano è molto più cara e il tempo è spesso grigio e nebbioso. Molti dicono che Roma è più "autentica" e passionale, mentre Milano è più "europea" e organizzata. Alla fine, la scelta dipende da cosa si cerca: la bellezza caotica della storia o l'efficienza della modernità.
+</p>
+<p><strong>Pergunta:</strong> De acordo com o texto, qual é uma vantagem de Milão em comparação com Roma?</p>
+<ol type="A">
+  <li>Il clima è migliore e più soleggiato.</li>
+  <li>È una città più antica e con più storia.</li>
+  <li>È più efficiente, più internazionale e offre maggiori opportunità di lavoro.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Complete a frase: "Questa pizza è _________ (buonissima)."</li>
+    <li>Escolha a forma correta: "Marco è più alto (di/che) me."</li>
+    <li>Transforme em superlativo relativo: "Venezia è una città romantica." -> Venezia è la città _________ romantica _________ mondo.</li>
+    <li>Escolha a forma correta: "Preferisco leggere (di/che) guardare la TV."</li>
+    <li>Complete com o comparativo de igualdade: "Tu sei _________ alto _________ tuo fratello."</li>
+    <li>Traduza para o italiano: "Este é o pior filme de todos."</li>
+    <li>Escolha a forma correta: "Il mio appartamento è più piccolo (del/che) tuo."</li>
+    <li>Transforme em superlativo absoluto: "Questo esercizio è facile." -> Questo esercizio è _________.</li>
+    <li>Traduza para o italiano: "A Itália é tão bonita quanto a Grécia."</li>
+    <li>Complete a frase: "Questo è il libro _________ interessante che ho mai letto."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `ZZ`</h4>
+  <p>A consoante dupla `ZZ` tem dois sons em italiano, assim como o `Z` simples, mas pronunciados com mais força. A diferença é sutil e muitas vezes depende da região.</p>
+  <ul>
+    <li><strong>ZZ Sonoro (som de /ddz/):</strong> É um som vibrante e forte. Pense em palavras como me<strong>zz</strong>o (MÉ-dzo - meio), a<strong>zz</strong>urro (a-DZÚR-ro - azul), organiz<strong>z</strong>are (or-ga-ni-DZÁ-re).</li>
+    <li><strong>ZZ Surdo (som de /tts/):</strong> É um som seco e rápido, como em "pi<strong>zz</strong>a". Pense em palavras como pia<strong>zz</strong>a (PIÁ-tsa - praça), pre<strong>zz</strong>o (PRÉT-so - preço), gra<strong>z</strong>ie (GRÁ-tsie - obrigado).</li>
+  </ul>
+   <p>A melhor maneira de aprender é pela exposição e imitação. Ao encontrar uma nova palavra com `zz`, ouça a pronúncia no áudio e tente replicar o som com a mesma intensidade.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Campanilismo</h4>
+  <p>O "campanilismo" é a forte identidade e o orgulho que os italianos têm por sua própria cidade ou região, muitas vezes acompanhado por uma rivalidade bem-humorada (e às vezes nem tanto) com as cidades vizinhas. A palavra vem de "campanile", a torre do sino que domina a praça de cada cidade. Essa rivalidade se manifesta em tudo: no futebol (o derby é a expressão máxima), na culinária (cada cidade afirma ter a receita original de um prato) e em piadas sobre os "defeitos" dos vizinhos. A eterna comparação entre Roma e Milão, ou entre Norte e Sul, é um exemplo em grande escala desse fenômeno. Entender o campanilismo é fundamental para compreender a alma da Itália, uma nação unida, mas orgulhosamente dividida em mil identidades locais.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>Os <strong>comparativos</strong> são usados para comparar dois elementos. Use <strong>più/meno ... di</strong> antes de substantivos e pronomes, e <strong>più/meno ... che</strong> antes de adjetivos, advérbios e verbos.</li>
+  <li>O comparativo de igualdade usa <strong>(così)... come</strong> ou <strong>(tanto)... quanto</strong>.</li>
+  <li>O <strong>Superlativo Relativo</strong> expressa o máximo em relação a um grupo (<em>il più bello del mondo</em>).</li>
+  <li>O <strong>Superlativo Absoluto</strong> expressa uma qualidade em seu grau máximo, sem comparação (<em>bellissimo</em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Faça uma pequena comparação entre sua cidade e outra cidade que você conhece. Escreva 3 frases: uma usando um comparativo de superioridade, uma usando um comparativo de igualdade e uma usando um superlativo absoluto. Exemplo: <em>"La mia città è più piccola di San Paolo. Però, è tranquilla come una città di campagna. Il cibo qui è buonissimo!"</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (È più efficiente, più internazionale e offre maggiori opportunità di lavoro.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>buonissima</li>
+    <li>di</li>
+    <li>più / del</li>
+    <li>che</li>
+    <li>tanto / quanto (ou alto come)</li>
+    <li>Questo è il peggior film di tutti.</li>
+    <li>del</li>
+    <li>facilissimo</li>
+    <li>L'Italia è tanto bella quanto la Grecia. / L'Italia è bella come la Grecia.</li>
+    <li>più</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
